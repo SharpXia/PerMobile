@@ -1,0 +1,28 @@
+{
+ "info": {
+  "arguments": [
+   "devicectl",
+   "device",
+   "info",
+   "lockState",
+   "--device",
+   "00000000-0000-4000-8000-0000000000A1",
+   "--json-output",
+   "/tmp/realios_recon/lockstate.json",
+   "--timeout",
+   "30"
+  ],
+  "commandType": "devicectl.device.info.lockState",
+  "environment": {
+   "TERM": "dumb"
+  },
+  "jsonVersion": 5,
+  "outcome": "success",
+  "version": "651.32"
+ },
+ "result": {
+  "deviceIdentifier": "00000000-0000-4000-8000-0000000000A1",
+  "passcodeRequired": true,
+  "unlockedSinceBoot": true
+ }
+}

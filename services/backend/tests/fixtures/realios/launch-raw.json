@@ -1,0 +1,52 @@
+{
+ "info": {
+  "arguments": [
+   "devicectl",
+   "device",
+   "process",
+   "launch",
+   "--device",
+   "00008130-00000000000000A1",
+   "com.perfeval.demo",
+   "--json-output",
+   "/tmp/realios_recon/launch.json"
+  ],
+  "commandType": "devicectl.device.process.launch",
+  "environment": {
+   "TERM": "dumb"
+  },
+  "jsonVersion": 5,
+  "outcome": "success",
+  "version": "651.32"
+ },
+ "result": {
+  "deviceIdentifier": "00000000-0000-4000-8000-0000000000A1",
+  "launchOptions": {
+   "activatedWhenStarted": true,
+   "arguments": [],
+   "environmentVariables": {
+    "TERM": "dumb"
+   },
+   "platformSpecificOptions": {},
+   "startStopped": false,
+   "terminateExistingInstances": false,
+   "user": {
+    "active": true
+   }
+  },
+  "process": {
+   "auditToken": [
+    4294967295,
+    501,
+    501,
+    501,
+    501,
+    15436,
+    0,
+    40746
+   ],
+   "executable": "file:///private/var/containers/Bundle/Application/00000000-0000-4000-8000-000000000002/Runner.app/Runner",
+   "processIdentifier": 15436
+  }
+ }
+}

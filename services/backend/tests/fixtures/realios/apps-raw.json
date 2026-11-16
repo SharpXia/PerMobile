@@ -1,0 +1,74 @@
+{
+ "info": {
+  "arguments": [
+   "devicectl",
+   "device",
+   "info",
+   "apps",
+   "--device",
+   "00000000-0000-4000-8000-0000000000A1",
+   "--json-output",
+   "/tmp/realios_recon/apps.json",
+   "--timeout",
+   "40"
+  ],
+  "commandType": "devicectl.device.info.apps",
+  "environment": {
+   "TERM": "dumb"
+  },
+  "jsonVersion": 5,
+  "outcome": "success",
+  "version": "651.32"
+ },
+ "result": {
+  "apps": [
+   {
+    "appClip": false,
+    "builtByDeveloper": true,
+    "bundleIdentifier": "com.perfeval.agenttool",
+    "bundleVersion": "1794797809",
+    "containerAccessible": true,
+    "defaultApp": false,
+    "hidden": false,
+    "internalApp": false,
+    "name": "AgentTool",
+    "removable": true,
+    "url": "file:///private/var/containers/Bundle/Application/00000000-0000-4000-8000-000000000001/AgentTool.app/",
+    "version": "0.5.15"
+   },
+   {
+    "appClip": false,
+    "builtByDeveloper": true,
+    "bundleIdentifier": "com.perfeval.demo",
+    "bundleVersion": "8",
+    "containerAccessible": true,
+    "defaultApp": false,
+    "hidden": false,
+    "internalApp": false,
+    "name": "demo",
+    "removable": true,
+    "url": "file:///private/var/containers/Bundle/Application/00000000-0000-4000-8000-000000000002/Runner.app/",
+    "version": "1.0.0"
+   },
+   {
+    "appClip": false,
+    "builtByDeveloper": true,
+    "bundleIdentifier": "com.perfeval.gamebox",
+    "bundleVersion": "4.3.4.1",
+    "containerAccessible": true,
+    "defaultApp": false,
+    "hidden": false,
+    "internalApp": false,
+    "name": "示例应用",
+    "removable": true,
+    "url": "file:///private/var/containers/Bundle/Application/00000000-0000-4000-8000-000000000003/ExampleApp1.app/",
+    "version": "4.3.4"
+   }
+  ],
+  "defaultAppsIncluded": false,
+  "deviceIdentifier": "00000000-0000-4000-8000-0000000000A1",
+  "hiddenAppsIncluded": false,
+  "internalAppsIncluded": false,
+  "removableAppsIncluded": true
+ }
+}
